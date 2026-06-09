@@ -1,0 +1,46 @@
+/*style-portofolio.css*/
+
+/*Gaya Umum*/
+body {
+    font-family: Arial, sans-serif; margin: 0;
+}
+
+main {
+    text-align: center;
+    padding: 20px;
+}
+
+.proyek-item img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.proyek-item {
+    width: 300px;
+    padding: 10px;
+}
+
+.menu-navigasi ul {
+    display: flex;
+    justify-content: center;
+    background-color: #333;
+    padding: 15px; 
+    margin:0;
+    list-style-type: none;
+}
+
+.menu-navigasi li {
+    margin:0 15px;
+}
+
+.menu-navigasi a {
+    color: white;
+    text-decoration: none;
+}
+
+.gallery-proyek {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}

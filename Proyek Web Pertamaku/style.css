@@ -1,0 +1,60 @@
+/*---Gaya Dasar & Tipografi---*/
+body{
+    font-family: Arial, sans-serif; margin:0;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/*---Mengatur Kontainer Utama (Box Model)---*/
+main, header, footer{
+    max-width: 800; /*Lebar maksimal konten*/
+    margin: 0 auto; /*Tril untuk membuat konten berada di tengah*/
+    padding: 20px;
+}
+
+header{
+    text-align: center;
+    border-bottom: 2px solid #ccc;
+    margin-bottom: 20px;
+}
+
+/*---Pewarnaan & tipografi Judul---*/
+h1{
+    color: #4a47a3;
+    font-size: 2.5em; /*em adalah satuan relatif terhadap font size induk*/
+}
+
+h2{
+    color: #706fd3;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px
+}
+
+/*---Memberi Gaya pada Gambar & Tautan---*/
+img{
+    display: block; /*Membuat gambar menjadi elemen blok*/
+    margin: 20px auto; /*Otomatis di tengah*/
+    max-width: 350px;
+    border-radius: 20%; /*Trik membuat gambar menjadi bulat*/
+    border: 5px solid white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+a:hover{
+    text-decoration: none; /*Garris bawah muncul saat kursor di atasnya*/
+}
+
+a:hover{
+    text-decoration: none;
+}
+
+/*Gaya untuk Footer*/
+footer{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.9em;
+    color: #777;
+}

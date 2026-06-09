@@ -1,0 +1,31 @@
+body { 
+    text-align: center; 
+    font-family: sans-serif;
+ }
+
+#bohlam {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%; /* Membuat bulat */
+    margin: 30px auto;
+    border: 2px solid #ec9e17;
+    /* Ini adalah kondisi default (mati) */
+    background-color: rgb(252, 119, 3); /* Abu-abu */
+    transition: all 0.3s; /* Animasi halus saat berubah */
+}
+
+/* Ini adalah KELAS CSS yang akan kita tambahkan dengan JS */
+.nyala {
+    background-color:yellow; /* kuning */
+    box-shadow: 
+        0 0 4000px rgb(252, 119, 3),
+        0 0 4000px rgb(252, 119, 3),
+        0 0 4000px rgb(252, 119, 3),
+        0 0 4000px rgb(252, 119, 3);/* matahari menyala wkwk */
+
+}
+
+button { 
+    padding: 10px 20px; 
+    font-size: 1em
+ }
